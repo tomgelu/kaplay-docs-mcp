@@ -1,0 +1,89 @@
+# Node.js dependencies
+node_modules/
+
+cache/
+
+# Build directories
+dist/
+build/
+out/
+coverage/
+.cache/
+.tmp/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+npm-shrinkwrap.json
+
+# Environment files
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Misc
+*.bak
+*.tmp
+*.log
+*.cache
+*.local
+*.orig
+*.rej
+
+# Generated documentation and metadata
+docs/_build/
+
+# Dependency directories
+bower_components/
+jspm_packages/
+
+# Static site generators
+.cache/
+public/
+
+# Ignore compiled files
+*.exe
+*.dll
+*.so
+*.dylib
+*.class
+*.jar
+*.pyc
+*.pdb
+*.obj
+*.o
+*.out
+
+# Ignore package managers lock files if not needed
+yarn.lock
+pnpm-lock.yaml
+
+# Ignore temporary directories
+tmp/
+temp/
+
+# Ignore backup files
+*~
+*.swp
+*.swo
